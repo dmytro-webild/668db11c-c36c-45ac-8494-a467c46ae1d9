@@ -159,7 +159,7 @@ export default function LandingPage() {
         {
           id: "f2",          title: "Are you fully insured?",          content: "Yes, we carry comprehensive insurance for all our work."},
         {
-          id: "f3",          title: "How do I get a quote?",          content: "Simply fill out our contact form and we will get back to you shortly."},
+          id: "f3",          title: "How do I get a quote?",          content: "Simply fill out our contact form below for a rapid response within 24 hours. Fill out the form below for a rapid response within 24 hours."},
       ]}
       title="Common Questions"
       faqsAnimation="slide-up"
