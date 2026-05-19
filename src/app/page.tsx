@@ -32,21 +32,13 @@ export default function LandingPage() {
       <NavbarLayoutFloatingOverlay
       navItems={[
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Services",
-          id: "services",
-        },
+          name: "Services",          id: "services"},
         {
-          name: "Testimonials",
-          id: "testimonials",
-        },
+          name: "Testimonials",          id: "testimonials"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Anytime Gardening"
     />
@@ -55,38 +47,19 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplitDualMedia
       background={{
-        variant: "sparkles-gradient",
-      }}
+        variant: "sparkles-gradient"}}
       title="Bringing Your Garden Dreams to Life, Anytime."
       description="Professional landscaping and gardening services to transform your outdoor space into a lush, tranquil oasis. Reliable, expert care for every season."
       tag="Trusted Gardening Experts"
       buttons={[
         {
-          text: "Book a Consultation",
-          href: "#contact",
-        },
+          text: "Book a Consultation",          href: "#contact"},
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vxut8j",
-          imageAlt: "Luxurious garden transformation",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vxut8j",          imageAlt: "Luxurious garden transformation"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wwn7k3",
-          imageAlt: "Stone garden pathway",
-        },
-        {
-          imageSrc: "asset://hero-extra-3",
-          imageAlt: "Blooming flower beds",
-        },
-        {
-          imageSrc: "asset://hero-extra-4",
-          imageAlt: "Professional gardening team",
-        },
-        {
-          imageSrc: "asset://hero-extra-5",
-          imageAlt: "Pristine lawn landscaping",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=wwn7k3",          imageAlt: "Stone garden pathway"}
       ]}
       mediaAnimation="slide-up"
       rating={5}
@@ -102,9 +75,7 @@ export default function LandingPage() {
       title="Professional Care for Your Green Spaces"
       buttons={[
         {
-          text: "Our Story",
-          href: "#",
-        },
+          text: "Our Story",          href: "#"},
       ]}
       tagIcon={Leaf}
     />
@@ -118,20 +89,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Lawn Maintenance",
-          description: "Precision mowing and aeration for lush, healthy grass all year round.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ch33ck",
-        },
+          title: "Lawn Maintenance",          description: "Precision mowing and aeration for lush, healthy grass all year round.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=ch33ck"},
         {
-          title: "Landscape Design",
-          description: "Custom designs to create the perfect outdoor environment for your lifestyle.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=31sypj",
-        },
+          title: "Landscape Design",          description: "Custom designs to create the perfect outdoor environment for your lifestyle.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=31sypj"},
         {
-          title: "Tree & Hedge Care",
-          description: "Professional trimming and maintenance to keep your plants healthy and tidy.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1ei7un",
-        },
+          title: "Tree & Hedge Care",          description: "Professional trimming and maintenance to keep your plants healthy and tidy.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=1ei7un"},
       ]}
       title="Expert Gardening Solutions"
       description="Comprehensive landscaping maintenance tailored to your needs."
@@ -145,23 +107,14 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "m1",
-          icon: CheckCircle,
-          title: "Projects Completed",
-          value: "1,200+",
-        },
+          id: "m1",          icon: CheckCircle,
+          title: "Projects Completed",          value: "1,200+"},
         {
-          id: "m2",
-          icon: Award,
-          title: "Years of Experience",
-          value: "15+",
-        },
+          id: "m2",          icon: Award,
+          title: "Years of Experience",          value: "15+"},
         {
-          id: "m3",
-          icon: Star,
-          title: "Customer Rating",
-          value: "4.9/5",
-        },
+          id: "m3",          icon: Star,
+          title: "Customer Rating",          value: "4.9/5"},
       ]}
       title="Our Impact in Numbers"
       description="Dedicated to excellence in every project we undertake."
@@ -175,48 +128,24 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "t1",
-          name: "John Doe",
-          handle: "@johndoe",
-          testimonial: "Anytime Gardening transformed our messy yard into a paradise. Outstanding work!",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6yhlq8",
-        },
+          id: "t1",          name: "John Doe",          handle: "@johndoe",          testimonial: "Anytime Gardening transformed our messy yard into a paradise. Outstanding work!",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=6yhlq8"},
         {
-          id: "t2",
-          name: "Jane Smith",
-          handle: "@janesmith",
-          testimonial: "Very professional and always on time. Highly recommended.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=53c9bw",
-        },
+          id: "t2",          name: "Jane Smith",          handle: "@janesmith",          testimonial: "Very professional and always on time. Highly recommended.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=53c9bw"},
         {
-          id: "t3",
-          name: "Alex Brown",
-          handle: "@alexb",
-          testimonial: "Efficient, friendly, and great results every time.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=h4z91j",
-        },
+          id: "t3",          name: "Alex Brown",          handle: "@alexb",          testimonial: "Efficient, friendly, and great results every time.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=h4z91j"},
         {
-          id: "t4",
-          name: "Sam Wilson",
-          handle: "@samw",
-          testimonial: "They truly care about garden health and aesthetic.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=a13os2",
-        },
+          id: "t4",          name: "Sam Wilson",          handle: "@samw",          testimonial: "They truly care about garden health and aesthetic.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=a13os2"},
         {
-          id: "t5",
-          name: "Maria Garcia",
-          handle: "@mgarcia",
-          testimonial: "Absolutely thrilled with our newly designed patio landscape.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=lykvv5",
-        },
+          id: "t5",          name: "Maria Garcia",          handle: "@mgarcia",          testimonial: "Absolutely thrilled with our newly designed patio landscape.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=lykvv5"},
       ]}
       showRating={true}
       title="Words from Our Clients"
+      description="We value our clients' feedback."
     />
   </div>
 
@@ -226,20 +155,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "f1",
-          title: "Do you offer seasonal contracts?",
-          content: "Yes, we provide flexible seasonal maintenance plans.",
-        },
+          id: "f1",          title: "Do you offer seasonal contracts?",          content: "Yes, we provide flexible seasonal maintenance plans."},
         {
-          id: "f2",
-          title: "Are you fully insured?",
-          content: "Yes, we carry comprehensive insurance for all our work.",
-        },
+          id: "f2",          title: "Are you fully insured?",          content: "Yes, we carry comprehensive insurance for all our work."},
         {
-          id: "f3",
-          title: "How do I get a quote?",
-          content: "Simply fill out our contact form and we will get back to you shortly.",
-        },
+          id: "f3",          title: "How do I get a quote?",          content: "Simply fill out our contact form and we will get back to you shortly."},
       ]}
       title="Common Questions"
       faqsAnimation="slide-up"
@@ -254,22 +174,14 @@ export default function LandingPage() {
       description="Send us a message and let's start planning your dream garden."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-          required: true,
+          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
         },
         {
-          name: "email",
-          type: "email",
-          placeholder: "Your Email",
-          required: true,
+          name: "email",          type: "email",          placeholder: "Your Email",          required: true,
         },
       ]}
       textarea={{
-        name: "message",
-        placeholder: "Tell us about your project",
-        required: true,
+        name: "message",        placeholder: "Tell us about your project",        required: true,
       }}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=cav28w"
     />
@@ -281,25 +193,17 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "About",
-              href: "#about",
-            },
+              label: "About",              href: "#about"},
             {
-              label: "Services",
-              href: "#services",
-            },
+              label: "Services",              href: "#services"},
           ],
         },
         {
           items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
